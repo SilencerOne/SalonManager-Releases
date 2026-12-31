@@ -8,6 +8,8 @@ Die Kundenkartei für Friseursalons: Kunden, Behandlungen und Rezepturen an eine
 
 Datei öffnen und den Schritten folgen. Neue Versionen bietet das Programm später selbst an.
 
+Eine Version für Linux ist geplant.
+
 Was sich geändert hat, steht bei den [Versionen](https://github.com/SilencerOne/SalonManager-Releases/releases).
 
 ## Funktionen
