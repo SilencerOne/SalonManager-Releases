@@ -1,30 +1,23 @@
-# SalonManager – Downloads & Releases
+# SalonManager
 
-Dieses öffentliche Repository dient ausschließlich zur Bereitstellung der **fertigen Installationsdateien und Binaries** für **SalonManager Desktop** (Windows & Linux).
+Die Kundenkartei für Friseursalons: Kunden, Behandlungen und Rezepturen an einem Ort, lokal auf deinem PC und ohne Internetverbindung nutzbar.
 
-> Der Quellcode wird in einem privaten Repository verwaltet. Kundendaten oder Datenbanken sind hier niemals enthalten.
+## Download
 
-## Aktuelle Version herunterladen
+**[SalonManager für Windows herunterladen](https://github.com/SilencerOne/SalonManager-Releases/releases/latest/download/SalonManager-Setup.exe)** (64 Bit)
 
-Gehe rechts auf **[Releases](https://github.com/SilencerOne/SalonManager-Releases/releases)** und lade die passende Datei für dein System herunter:
+Datei öffnen und den Schritten folgen. Neue Versionen bietet das Programm später selbst an.
 
-- **Windows:** `SalonManager-Setup.exe` (Installer, benötigt kein installiertes Python)
-- **Linux:** Archiv der Standalone-Version (`SalonManager-linux-x86_64.tar.gz`)
+Was sich geändert hat, steht bei den [Versionen](https://github.com/SilencerOne/SalonManager-Releases/releases).
 
-## Neues Release veröffentlichen (für Entwickler)
+## Funktionen
 
-Nach einem lokalen Build (`.\build_windows.ps1` bzw. `./build_linux.sh`) kann eine neue Version einfach per GitHub CLI hochgeladen werden:
+- Kundenkartei mit Suche, Notizen und Geburtstagen
+- Behandlungshistorie; die letzte Rezeptur lässt sich mit einem Klick wiederholen
+- Mitarbeiter mit eigenen Avataren
+- Automatische Backups auf Festplatte, USB-Stick, Netzlaufwerk oder FTP-Server, auf Wunsch verschlüsselt
+- Helles und dunkles Design, auch für Tablets geeignet
 
-```powershell
-gh release create v1.0.0 Output\SalonManager-Setup.exe `
-  --repo SilencerOne/SalonManager-Releases `
-  --title "SalonManager v1.0.0" `
-  --notes "Erstveröffentlichung SalonManager Desktop"
-```
+## Deine Daten
 
-## Hinweise zu deinen Daten
-
-Deine lokale Kundenkartei wird außerhalb des Programmordners gespeichert und bleibt bei Updates oder Deinstallationen vollständig erhalten:
-
-- **Windows:** `%LOCALAPPDATA%\SalonManager\salonmanager.db`
-- **Linux:** `~/.local/share/SalonManager/salonmanager.db`
+Alle Kundendaten liegen auf deinem PC unter `%LOCALAPPDATA%\SalonManager\salonmanager.db` und bleiben bei Updates erhalten. Richte am besten gleich ein automatisches Backup ein: **Einstellungen → Backup & Export**.
